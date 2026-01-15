@@ -8,8 +8,8 @@ Most AI writing assistants generate content. This one doesn't. Instead, it:
 
 - Reads your existing notes to understand your themes and voice
 - Identifies topics worth exploring
-- Interviews you with probing questions, one at a time
-- Pushes back when you trail off or dismiss your ideas as "naive"
+- Interviews you with questions, one at a time
+- Pushes back when you doubt your ideas
 - Helps you see the shape of your argument
 - Tracks discussions from exploration to publication
 
